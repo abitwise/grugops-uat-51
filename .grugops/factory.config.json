@@ -1,0 +1,1 @@
+{ "delivery": { "flow": "local-main", "merger": "agent", "target": "develop", "model": "integration-branch", "pr_base": "main" } }
